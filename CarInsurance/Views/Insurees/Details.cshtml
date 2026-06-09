@@ -1,0 +1,42 @@
+@model CarInsurance.Models.Insuree
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+<div>
+    <h4>Insuree</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">First Name</dt>
+        <dd class="col-sm-10">@Model.FirstName</dd>
+
+        <dt class="col-sm-2">Last Name</dt>
+        <dd class="col-sm-10">@Model.LastName</dd>
+
+        <dt class="col-sm-2">Email</dt>
+        <dd class="col-sm-10">@Model.EmailAddress</dd>
+
+        <dt class="col-sm-2">Date of Birth</dt>
+        <dd class="col-sm-10">@Model.DateOfBirth</dd>
+
+        <dt class="col-sm-2">Car</dt>
+        <dd class="col-sm-10">@Model.CarYear @Model.CarMake @Model.CarModel</dd>
+
+        <dt class="col-sm-2">DUI</dt>
+        <dd class="col-sm-10">@Model.DUI</dd>
+
+        <dt class="col-sm-2">Speeding Tickets</dt>
+        <dd class="col-sm-10">@Model.SpeedingTickets</dd>
+
+        <dt class="col-sm-2">Coverage Type</dt>
+        <dd class="col-sm-10">@Model.HasFullCoverage</dd>
+
+        <dt class="col-sm-2">Quote</dt>
+        <dd class="col-sm-10">@Model.Quote</dd>
+    </dl>
+
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>
